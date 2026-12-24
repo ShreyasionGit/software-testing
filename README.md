@@ -20,7 +20,7 @@ Practice testing of saucedemo.com (a demo shopping site).
 - Actual Result: All products show the same dog picture
 - Severity: Medium
 - Priority: High
-- Screenshot:<img width="1917" height="1028" alt="image" src="https://github.com/user-attachments/assets/d575b0fb-43bf-466b-8f0c-922543e09e8d" />
+- Screenshot:<img <img width="1600" height="765" alt="image" src="https://github.com/user-attachments/assets/482b43e7-7392-4392-8a75-5a1d461c7a4e" />
 
 ### BUG02: Sorting by price does not work for problem_user
 - Browser/Device: Chrome, Windows 11
@@ -33,6 +33,41 @@ Practice testing of saucedemo.com (a demo shopping site).
 - Actual Result: The product order does not change
 - Severity: Medium
 - Priority: Medium
-- Screenshot:<img width="1917" height="1023" alt="image" src="https://github.com/user-attachments/assets/940bef5c-0acc-4bae-93aa-5e070d44dccd" />
+- Screenshot:<img <img width="1600" height="770" alt="image" src="https://github.com/user-attachments/assets/79f90f01-7cf7-4def-a823-97526a1f5803" />
+
+
+### BUG03: Some products cannot be added to the cart for problem_user
+- Browser/Device: Chrome, Windows 11
+- Precondition: Logged in as "problem_user"
+- Steps:
+  1. Open the Products page
+  2. Click "Add to cart" on Sauce Labs Bolt T-Shirt
+  3. Click "Add to cart" on Sauce Labs Fleece Jacket
+- Expected Result: Both products are added and the cart count increases
+- Actual Result: The products are not added
+- Severity: High
+- Priority: High
+- Screenshot:<img width="1915" height="975" alt="image" src="https://github.com/user-attachments/assets/30df2f6c-1cc9-4600-985f-86c3c1fa19cc" />
+
+
+### BUG04: "Remove" button does not work for problem_user
+- Browser/Device: Chrome, Windows 11
+- Precondition: Logged in as "problem_user", Sauce Labs Backpack is added to the cart
+- Steps:
+  1. Open the Products page
+  2. Click "Remove" on Sauce Labs Backpack
+- Expected Result: Product is removed and the cart count decreases
+- Actual Result: Product stays in the cart and the count does not change
+- Severity: High
+- Priority: High
+- Screenshot:<img width="1915" height="975" alt="image" src="https://github.com/user-attachments/assets/aef1042b-5409-49fe-b36b-7415d0223904" />
+
+## OUTCOMES
+- Manual, functional, and exploratory testing on a demo e-commerce flow
+- Writing clear test cases (preconditions, steps, expected vs. actual results)
+- Reporting bugs with reproducible steps, cropped screenshots, severity, and priority
+
+## Note
+`saucedemo.com` is a public demo site built for testing practice. The `problem_user` account intentionally contains defects used here for bug reporting practice.
 
 
